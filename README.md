@@ -1,6 +1,8 @@
 # Comien2Sinmiedo — *La última vez que empiezas*
 
-Recursos interactivos del programa de transformación conductual con la nutrición como vehículo.
+> Recursos interactivos del programa de transformación conductual con la nutrición como vehículo.
+
+[![Licencia](https://img.shields.io/badge/licencia-privada-red)](.) [![Módulos](https://img.shields.io/badge/m%C3%B3dulos-7%2B0-blue)](Recursos%20interactivos/)
 
 ## Qué es este curso
 
